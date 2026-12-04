@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "name": "Basamma",
+      "email": "basu@gmail.com",
+      "password": "$2a$10$ZWohiVg0ctMdxfP/ej0Oq.Wh/2Q8tvwJoc7fG2dhel5yXbKDtfSje"
+    }
+  ],
+  "orders": [
+    {
+      "id": "5d4fa8dc-732e-4225-81d6-3a42ef299832",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "items": [
+        {
+          "id": "p5",
+          "name": "Organic Compost",
+          "price": 450,
+          "qty": 1
+        },
+        {
+          "id": "p8",
+          "name": "Groundnut Seeds",
+          "price": 220,
+          "qty": 1
+        },
+        {
+          "id": "p2",
+          "name": "Urea",
+          "price": 266,
+          "qty": 1
+        }
+      ],
+      "total": 936,
+      "address": "Ballari",
+      "status": "Placed",
+      "createdAt": "2026-12-03T15:08:20.879Z"
+    }
+  ],
+  "rentals": [
+    {
+      "id": "c15d3661-d75b-47bb-858a-032c42de8409",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Power Tiller",
+      "days": 1,
+      "total": 900,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:04:44.287Z"
+    },
+    {
+      "id": "392e3a33-5452-4c11-8426-8968bb1d342a",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Tractor",
+      "days": 1,
+      "total": 1800,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:06:22.475Z"
+    },
+    {
+      "id": "62cdc38c-89fe-494a-8c1d-6d8a4b7649bb",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Tractor",
+      "days": 2,
+      "total": 3600,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:06:26.011Z"
+    },
+    {
+      "id": "8644e9fa-71a7-4b29-abfd-fc96f9d3fd4e",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Tractor",
+      "days": 2,
+      "total": 3600,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:06:51.813Z"
+    },
+    {
+      "id": "e5329bf4-83b7-4384-b43d-5a9661feec7e",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Power Tiller",
+      "days": 1,
+      "total": 900,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:06:53.896Z"
+    },
+    {
+      "id": "4f8b2c6f-2387-4d8d-ae6a-3261b2efcd07",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Power Tiller",
+      "days": 3,
+      "total": 2700,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:06:59.147Z"
+    },
+    {
+      "id": "d2b59516-d6bb-416e-a4be-4ae9dbf153ea",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Power Tiller",
+      "days": 3,
+      "total": 2700,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:07:00.937Z"
+    },
+    {
+      "id": "705acc0e-85a3-409c-92df-eceb07c87745",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Power Tiller",
+      "days": 1,
+      "total": 900,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:09:23.433Z"
+    },
+    {
+      "id": "63469ea5-7487-491c-9504-d23652c6d604",
+      "userId": "8c6868f6-f001-45b6-8bbd-4a7d085af87a",
+      "equipment": "Rotavator",
+      "days": 1,
+      "total": 1200,
+      "status": "Request received",
+      "createdAt": "2026-12-03T15:09:42.647Z"
+    }
+  ]
+}
